@@ -216,3 +216,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Raster data files (too large for git)
+data/*.tif
+data/*.zip
+data/_*
+
+# Temporary raster files generated during analysis
+output/_*_tmp.tif

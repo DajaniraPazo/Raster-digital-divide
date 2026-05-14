@@ -83,10 +83,10 @@ raster-digital-divide/
 | `conn_norm.tif` | Capa de conectividad normalizada al rango [0,1], reproyectada y alineada con VNL |
 | `ibd_brecha_digital.tif` | Índice de Brecha Digital = VNL_norm − Connectivity_norm, rango [−1, 1] |
 | `clasificacion_brecha.tif` | Clasificación 2×2: urbano/rural × conectado/excluido |
-| `dashboard_brecha_digital.png` | Panel visual con los 4 mapas temáticos a 150 dpi |
+| `dashboard_brecha_digital.png` | Panel visual con los 6 capas temáticas a 300 dpi |
 
 ---
 
 ## Principales hallazgos
 
-La región de Cusco presenta una marcada concentración de conectividad en el área metropolitana de la ciudad de Cusco y el Valle Sagrado, mientras que las provincias altoandinas como Espinar, Chumbivilcas y Canas muestran alta exclusión digital crítica (alta población estimada por VNL pero cobertura móvil casi nula). El Índice de Brecha Digital revela que aproximadamente el 60–70 % del territorio cusqueño pertenece a la categoría de "División Crítica", donde ni la urbanización ni la conectividad están presentes, evidenciando una desigualdad digital estructural que requiere intervención prioritaria en infraestructura de telecomunicaciones.
+El **91.79 % del territorio de Cusco** (953 524 píxeles, ≈205 143 km²) cae en la clase "División Crítica" (VNL < 0.15 y conectividad < 0.15), lo que revela una exclusión digital casi total en zonas rurales y altoandinas. La correlación de Pearson entre las luces nocturnas y la cobertura móvil es débil pero estadísticamente significativa (r = 0.094, p = 3.56 × 10⁻⁸), confirmando que la expansión de la conectividad no sigue el patrón espacial de la urbanización. La prueba t de Welch entre la Clase 1 (Conexión Urbana) y la Clase 4 (División Crítica) arroja t = 413.64 (p ≈ 0, d de Cohen = 5.85), un efecto de magnitud enorme que evidencia la brecha estructural entre las áreas metropolitanas conectadas y el vasto territorio rural sin cobertura.

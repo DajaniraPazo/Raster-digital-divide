@@ -217,10 +217,13 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Raster data files (too large for git)
-data/*.tif
-data/*.zip
-data/_*
+# Data directory — input files never versioned
+data/
 
 # Temporary raster files generated during analysis
 output/_*_tmp.tif
+output/_*
+
+# Extra output PNGs (intermediate maps) — only dashboard goes to repo
+output/mapa*.png
+output/kde_distributions.png
